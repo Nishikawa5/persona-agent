@@ -1,0 +1,5 @@
+.env
+prompts
+config.json
+__pycache__
+my_bot.py
